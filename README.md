@@ -27,13 +27,13 @@ Bookbot reads a plain text book file and produces a comprehensive analysis repor
 
 1. Clone this repository or download the files:
 ```bash
-git clone <repository-url>
+git clone git@github.com:Kotsucoder/Bookbot.git
 cd Bookbot
 ```
 
 2. Ensure Python 3.10+ is installed:
 ```bash
-python3 --version
+python3.10 --version
 ```
 
 ## Usage
